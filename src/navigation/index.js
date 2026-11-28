@@ -2,9 +2,9 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { Pressable, Text } from 'react-native';
 import { FontAwesome5 } from '@expo/vector-icons';
-import ProductsScreen from './screens/ProductsScreen';
-import ProductDetailsScreen from './screens/ProductDetailsScreen';
-import ShoppingCart from './screens/ShoppingCart';
+import ProductsScreen from '../screens/ProductsScreen';
+import ProductDetailsScreen from '../screens/ProductDetailsScreen';
+import ShoppingCart from '../screens/ShoppingCart';
 
 const Stack = createNativeStackNavigator();
 
